@@ -1,0 +1,17 @@
+[project]
+name = "databasemigrationagent"
+version = "0.1.0"
+description = "AI-powered database migration agent"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "azure-core",
+    "azure-identity",
+    "openai",
+    "pyodbc",
+    "python-dotenv",
+    "requests",
+]
+
+[tool.uv]
+package = false
